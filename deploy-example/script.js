@@ -1,6 +1,6 @@
 
 
-const head = document.querySelector('#h1');
+const head = document.querySelector('#head');
 
 function changeHead() {
     head.innerText = 'New Head';
